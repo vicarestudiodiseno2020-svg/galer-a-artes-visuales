@@ -62,7 +62,7 @@ export default function App() {
             href="#inicio"
             className="text-xl sm:text-2xl font-serif font-medium tracking-tight text-[#141413] whitespace-nowrap shrink-0"
           >
-            Taller Carbonilla
+            Artes Visuales Carol
           </a>
 
           {/* Zone 2: Concise Navigation Links */}
@@ -99,7 +99,7 @@ export default function App() {
           {/* Zone 3: Single Primary Action */}
           <div className="flex items-center gap-3 shrink-0">
             <a
-              href={buildWhatsAppUrl('Hola, quiero consultar por las obras de Taller Carbonilla.')}
+              href={buildWhatsAppUrl('Hola, quiero consultar por las obras de Artes Visuales Carol.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 bg-[#15613B] text-white text-xs sm:text-sm font-medium hover:bg-[#104D2F] transition-colors whitespace-nowrap shrink-0"
@@ -383,7 +383,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
             <div className="font-serif text-lg font-medium text-[#141413]">
-              Taller Carbonilla
+              Artes Visuales Carol
             </div>
             <p className="mt-1 text-xs text-[#575652]">
               Dibujos originales a carbonilla · Envíos certificados y encargos a medida.
@@ -401,7 +401,7 @@ export default function App() {
               Contacto
             </a>
             <a
-              href={buildWhatsAppUrl('Hola, quiero consultar por la galería Taller Carbonilla.')}
+              href={buildWhatsAppUrl('Hola, quiero consultar por la galería Artes Visuales Carol.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-[#15613B] hover:underline"

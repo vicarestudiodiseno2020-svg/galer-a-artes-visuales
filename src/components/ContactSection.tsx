@@ -5,6 +5,7 @@ import {
   Artwork,
   STUDIO_EMAIL,
   STUDIO_INSTAGRAM,
+  WHATSAPP_DISPLAY,
   buildWhatsAppUrl,
 } from '../data/artworks';
 import { WhatsAppIcon } from './WhatsAppIcon';
@@ -57,14 +58,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
             {/* Primary WhatsApp Card */}
             <div className="bg-[#F7F7F5] border border-[#E6E5E0] p-6 space-y-4">
-              <div className="text-sm font-semibold text-[#141413]">
-                Atención inmediata por WhatsApp
+              <div className="flex items-baseline justify-between gap-2">
+                <div className="text-sm font-semibold text-[#141413]">
+                  Atención inmediata por WhatsApp
+                </div>
+                <span className="text-xs text-[#575652] tabular-nums">{WHATSAPP_DISPLAY}</span>
               </div>
               <p className="text-sm text-[#575652] leading-relaxed">
                 Envíame una foto si deseas cotizar un retrato o consúltame por cualquiera de las 12 obras de la galería.
               </p>
               <a
-                href={buildWhatsAppUrl('Hola, visité la galería Taller Carbonilla y me gustaría hacer una consulta.')}
+                href={buildWhatsAppUrl('Hola, visité la galería Artes Visuales Carol y me gustaría hacer una consulta.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 bg-[#15613B] text-white text-sm font-medium hover:bg-[#104D2F] transition-colors whitespace-nowrap"

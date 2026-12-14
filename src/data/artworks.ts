@@ -48,7 +48,8 @@ export interface Artwork {
   costs: ArtworkCosts;
 }
 
-export const WHATSAPP_NUMBER = '5491155500192';
+export const WHATSAPP_NUMBER = '59892699796';
+export const WHATSAPP_DISPLAY = '+598 92 699 796';
 export const STUDIO_EMAIL = 'hola@tallercarbonilla.com';
 export const STUDIO_INSTAGRAM = '@tallercarbonilla';
 
