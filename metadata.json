@@ -1,0 +1,6 @@
+{
+  "name": "Taller Carbonilla — Galería de Dibujo al Carbón",
+  "description": "Galería de arte visual moderna y minimalista dedicada a creaciones originales en dibujo a carbonilla, con detalles de cada obra, formatos de entrega, costos y contacto directo por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
